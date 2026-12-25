@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Youtube MS</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_shorts">শর্টস</string>
+    <string name="nav_upload">আপলোড</string>
+    <string name="nav_explore">ক্যাটাগরি</string>
+    <string name="nav_library">লাইব্রেরি</string>
+    <string name="search_hint">ভিডিও, ট্যাগ বা ক্যাটাগরি খুঁজুন…</string>
+    <string name="sheet_setup_title">গুগল শিট কানেকশন</string>
+    <string name="publish_video">ভিডিও প্রকাশ করুন</string>
+    <string name="fetch_metadata">তথ্য আনুন</string>
+    <string name="secret_code_label">গোপন প্রকাশ কোড</string>
+    <string name="secret_code_error">ভুল গোপন কোড! সঠিক কোড না দিলে প্রকাশ করা যাবে না।</string>
+    <string name="invalid_video_link">অনুগ্রহ করে একটি সঠিক ভিডিও লিঙ্ক দিন।</string>
+    <string name="empty_feed_title">Youtube MS-এ স্বাগতম</string>
+    <string name="empty_feed_subtitle">আপনার প্রথম ভিডিও বা শর্টস লিঙ্ক আপলোড করে শুরু করুন।</string>
+    <string name="connect_sheet_btn">গুগল শিট কানেক্ট করুন</string>
+    <string name="upload_first_btn">ভিডিও আপলোড করুন</string>
+    <string name="no_shorts_title">কোনো শর্টস এখনো নেই</string>
+    <string name="no_shorts_subtitle">আপলোড ট্যাব থেকে শর্ট ভিডিওর লিঙ্ক যোগ করুন।</string>
+    <string name="content_desc_app_logo">Youtube MS লোগো</string>
+    <string name="content_desc_search">ভিডিও খুঁজুন</string>
+    <string name="content_desc_sync">গুগল শিট সিঙ্ক করুন</string>
+    <string name="content_desc_settings">সেটিংস</string>
+    <string name="content_desc_back">পিছনে যান</string>
+    <string name="content_desc_play_pause">চালান বা থামান</string>
+    <string name="content_desc_fullscreen">ফুলস্ক্রিন টগল করুন</string>
+    <string name="content_desc_mute">শব্দ বন্ধ বা চালু করুন</string>
+    <string name="content_desc_like">পছন্দ করুন</string>
+    <string name="content_desc_save">সংরক্ষণ করুন</string>
+    <string name="content_desc_share">শেয়ার করুন</string>
+    <string name="content_desc_comment">মন্তব্য দেখুন</string>
+    <string name="content_desc_delete">ভিডিও মুছুন</string>
+</resources>

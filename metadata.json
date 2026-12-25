@@ -1,0 +1,6 @@
+{
+  "name": "Youtube MS",
+  "description": "ভিডিও ও শর্টস স্ট্রিমিং অ্যাপ — গুগল শিট ব্যাকএন্ড, অটো টাইটেল ও থাম্বনেইল এবং সিক্রেট কোড সুরক্ষিত পাবলিশিং।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
