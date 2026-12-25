@@ -1,7 +1,6 @@
 package com.example
 
 import android.app.Application
-import android.webkit.CookieManager
 import coil.ImageLoader
 import coil.ImageLoaderFactory
 import coil.disk.DiskCache
@@ -20,16 +19,6 @@ class YoutubeMsApplication : Application(), ImageLoaderFactory {
             .followRedirects(true)
             .followSslRedirects(true)
             .build()
-    }
-
-    override fun onCreate() {
-        super.onCreate()
-        // Gently initialize Chromium CookieManager early so first video playback starts faster.
-        try {
-            CookieManager.getInstance().setAcceptCookie(true)
-        } catch (_: Throwable) {
-            // Safe ignore if WebView provider is temporarily unavailable.
-        }
     }
 
     override fun newImageLoader(): ImageLoader {
